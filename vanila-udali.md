@@ -1,6 +1,6 @@
 # Javascript UI Module libraries
 
-## vanila-udali
+## [vanila-udali](https://github.com/amorfati0310/vanila-udali)
 
 * nav 
 * header
