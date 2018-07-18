@@ -30,5 +30,5 @@ npm install --save-dev babel-cli babel-preset-env
 transformers.
 
 
-* [Babel설명](https://jaeyeophan.github.io/2017/05/16/Everything-about-babel/)
+* [Babel설명_잘_나온_블로그](https://jaeyeophan.github.io/2017/05/16/Everything-about-babel/)
 * [tryPage](https://babeljs.io/repl)
