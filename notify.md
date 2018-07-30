@@ -24,6 +24,12 @@
 
 기존 방식에 비해서 더 깔끔해진 기분 이여서 기분이 좋다 
 
+> Ajax Helper 
 
+
+![](https://scontent-icn1-1.xx.fbcdn.net/v/t1.0-9/38222520_1834952896593814_6845177468861546496_n.jpg?_nc_cat=0&oh=e2aa52ee7a4807dcf95d29d1d64e96d5&oe=5C0D725B)
+
+elment를 받아서 하나씩 쏴주는 형식 // ? AJaxHelper라는 class로 만들 필요가 있었나 ??? 의문 
+일일이 instance를 만들어주고 메소드를 쓴다? 
 
 
