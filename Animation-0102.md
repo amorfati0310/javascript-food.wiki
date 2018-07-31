@@ -30,7 +30,9 @@ z-index는 상관이 없음 -> 꺼도 그대로 동작하는 걸 보면
 
 기존에 아는 개념으로는 position relatvie/ absoulte는 layer개념이여서 붕 뜬다고 알고 있는데 고로 
 
-<script async src="//jsfiddle.net/nt5fk671/embed/"></script>
+
+<script async src="//jsfiddle.net/nt5fk671/embed/">
+</script>
 
 
 
