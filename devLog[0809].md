@@ -8,4 +8,7 @@
 
 ### 배너 image 작업 
 
-* [crop-image](https://medium.com/@elad/how-to-crop-images-with-css-b8471d402b16)
+보여주는 최소 영역은 고정되어 있고 나머지가 는다. 
+처음 생각 min-width: 100vw로 해놓으면 되려나?
+
+* crop image 
