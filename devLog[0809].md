@@ -42,3 +42,10 @@
   }
 }
 ```
+
+class Slider {
+	constructor(nextActions){
+		this.slideOp =  nextActions.transitionend
+	}
+
+}
