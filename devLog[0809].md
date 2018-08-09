@@ -8,7 +8,19 @@
 
 ### 배너 image 작업 
 
-보여주는 최소 영역은 고정되어 있고 나머지가 는다. 
-처음 생각 min-width: 100vw로 해놓으면 되려나?
-
 * crop image 
+
+```css
+.banner__slide-list {
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+  img {
+    object-fit: cover;
+    min-width: 980px;
+    position: relative;
+    left: 50%;
+    transform: translate(-50%,0)
+  }
+}
+```
