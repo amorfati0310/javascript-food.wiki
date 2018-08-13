@@ -7,3 +7,8 @@
 * destructuring으로 코드 간결하게 하기 
 * scrollTop Bottom 비슷한 코드 하나로 해결할 수 있는 방향 및 속도 인자로 받는 방향으로 추가하기 
 * scroll-behavior공부하기 
+
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-behavior
+auto 
+smooth속성으로 하면 마치 transition하듯이 자연스럽게 움직인다 
