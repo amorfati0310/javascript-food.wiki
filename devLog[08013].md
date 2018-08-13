@@ -1,0 +1,9 @@
+# devLog 
+
+## Step8/ 크롱 리뷰 반영하기 
+
+이전 피드백 생각난 것 반영 
+* html validation 돌려보고 적용하기 
+* destructuring으로 코드 간결하게 하기 
+* scrollTop Bottom 비슷한 코드 하나로 해결할 수 있는 방향 및 속도 인자로 받는 방향으로 추가하기 
+* scroll-behavior공부하기 
