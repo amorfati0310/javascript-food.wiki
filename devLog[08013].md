@@ -35,3 +35,9 @@ module부분은 추후에 수정하도록 어떻게 수정해야 되지? webpack
 https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-behavior
 
 `scroll-behavior: smooth`속성으로 하면 마치 transition하듯이 자연스럽게 움직인다 
+
+
+
+버그 발견 
+
+* 왼쪽 x 축 스크롤 왜 생겼는지 원인 찾아내기 ;ㅁ; 
