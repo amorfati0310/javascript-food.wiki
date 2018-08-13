@@ -10,5 +10,5 @@
 
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-behavior
-auto 
-smooth속성으로 하면 마치 transition하듯이 자연스럽게 움직인다 
+
+`scroll-behavior: smooth`속성으로 하면 마치 transition하듯이 자연스럽게 움직인다 
