@@ -1,6 +1,6 @@
 # STep 9 auto Search 
-- [ ] 검색어를 입력하면 자동완성결과가 노출된다.
- API는 여기를 요청한다.
+- [ ] 검색어를 입력하면 자동완성결과가 노출된다.<br>
+ API는 여기를 요청한다.<br>
 https://docs.google.com/spreadsheets/d/1Z1EHT3meGchLY4FB0DBFqXmol_P4nteoNdMgEyt8IUo/edit#gid=1258152012
 
 - [ ] 노출된 데이터 중 검색어와 일치하는 단어는 색깔이 하이라이트 돼여 보여진다.
