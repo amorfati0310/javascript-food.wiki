@@ -18,5 +18,5 @@ https://docs.google.com/spreadsheets/d/1Z1EHT3meGchLY4FB0DBFqXmol_P4nteoNdMgEyt8
 
 [Input_MDN](https://developer.mozilla.org/en-US/docs/Web/Events/input)
 
-1.0 리스트 마크업 form아래에 추가하기 
-1.1 검색어가 입력될 때 ajax통신 기존에 입력된 검색어들을 통신을 통해서 가지고 온다. 
+1.0 리스트 마크업 form아래에 추가하기 <br>
+1.1 검색어가 입력될 때 ajax통신 기존에 입력된 검색어들을 통신을 통해서 가지고 온다. <br>
