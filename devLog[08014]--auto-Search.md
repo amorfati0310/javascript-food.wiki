@@ -10,3 +10,13 @@ https://docs.google.com/spreadsheets/d/1Z1EHT3meGchLY4FB0DBFqXmol_P4nteoNdMgEyt8
 - [ ] 선택된 상태에서 엔터키를 입력하면 해당검색어가 위쪽 검색input창에 추가된다.  
 - [ ] 동시에 검색결과창은 사라진다.
 - [ ] 실제 검색버튼을 눌러도 검색이 이뤄지진 않으며, 자동완성 결과 창은 닫힌다. 
+
+
+
+
+## 1. 검색어를 입력하면 자동완성결과가 노출된다.
+
+[Input_MDN](https://developer.mozilla.org/en-US/docs/Web/Events/input)
+
+1.0 리스트 마크업 form아래에 추가하기 
+1.1 검색어가 입력될 때 ajax통신 기존에 입력된 검색어들을 통신을 통해서 가지고 온다. 
