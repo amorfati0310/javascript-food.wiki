@@ -4,8 +4,8 @@
 
 [evanYou_compositoin_관련글](http://blog.evanyou.me/2014/01/03/composition-event/)
 
-HighLight되는 부분이 엄청 느렸다 넘어가는 속도가 ... 일단 눈에 보이는 부분을 처음에 Selector범위를 주지 않아서 this.keyWordList를 추가해주니 눈에 띄게 그래도 좋아졌다. 그리고 중첩된 li선택자를 빼고 data속성만으로 찾게 해주었다. 조금 더 좋아졌다. 근데 그래도 아직 이슈가 될 정도다 바로 바로 반응이 안 된다 _=''' 망했다 얼른 찾아보자 ! 
-
+HighLight되는 부분이 엄청 느렸다 넘어가는 속도가 ... 일단 눈에 보이는 부분을 처음에 Selector범위를 주지 않아서 this.keyWordList를 추가해주니 눈에 띄게 그래도 좋아졌다. 그리고 중첩된 li선택자를 빼고 data속성만으로 찾게 해주었다. 조금 더 좋아졌다. 근데 그래도 아직 이슈가 될 정도다 바로 바로 반응이 안 된다 _=''' 망했다 얼른 찾아보자 
+디버깅 중 반응이 느린 것보다 up&down 아예 한 번은 반응이 전체가 안 된다 _=''''이 부분을 해결해주어야 된다 ;;;
 ```js
 qs(`li[data-id="${firstIdx}"]`) 
 qs(`li[data-id="${firstIdx}"]`, this.keyWordList)) 
