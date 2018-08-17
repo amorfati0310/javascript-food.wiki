@@ -3,3 +3,12 @@
 * mouseover에도 반응해서 active되도록 설정 or hover에 반응 
 
 [evanYou_compositoin_관련글](http://blog.evanyou.me/2014/01/03/composition-event/)
+
+HighLight되는 부분이 엄청 느렸다 넘어가는 속도가 ... 일단 눈에 보이는 부분을 처음에 Selector범위를 주지 않아서 this.keyWordList를 추가해주니 눈에 띄게 그래도 좋아졌다. 그리고 중첩된 li선택자를 빼고 data속성만으로 찾게 해주었다. 조금 더 좋아졌다. 근데 그래도 아직 이슈가 될 정도다 바로 바로 반응이 안 된다 _=''' 망했다 얼른 찾아보자 ! 
+
+```js
+qs(`li[data-id="${firstIdx}"]`) 
+qs(`li[data-id="${firstIdx}"]`, this.keyWordList)) 
+qs(`[data-id="${firstIdx}"]`, this.keyWordList)) 
+
+```
