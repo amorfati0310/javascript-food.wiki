@@ -27,7 +27,7 @@ idea
   }
 ```
 
-이슈 01 
+###  이슈 01 
 왜? Enter이벤트를 form이 안 받는 것인가? 버튼은 또 받고 이상하다 
 ```js
   bindSaveKeyWords(handler){
