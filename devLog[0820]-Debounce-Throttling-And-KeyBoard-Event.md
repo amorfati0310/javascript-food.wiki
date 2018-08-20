@@ -15,6 +15,8 @@
 2. Model따로 뺄 필요가 있을까? 
 idea 
 * SearchForm-> Controller -> Model 
+
+
 * SearchForm-> Controller -> LocalStorage
 * SearchForm-> method로 LocalStorage직접 접근 why not?
 
@@ -103,5 +105,21 @@ view인자는 view메소드에 this를 그대로 가지고 있다. view에 종�
 가로 스크롤이 생기는 부분이 있다 아직 우선순위 하위로 기록만 해놓고 해결 할 것 !!! 
 
 ![2018-08-20 10 54 40](https://user-images.githubusercontent.com/25189066/44344639-21abf000-a4cc-11e8-9d55-efc5669e257f.png)
+
+
+
+keydown - 모든 키를 눌렀을때 (shift, alt, control, capslock 등의 키도 모두 인식한다. 단 한영변환, 한자 등의 특수키는 인식못함)
+
+keyup - 모든 키를 눌렀다 땠을때 (onkeydown에서 인식하는 키들을 인식)
+
+keypress - 실제로 글자가 써질때 (shift, enter 같은 키는 인식하지 못한다)
+
+keydown keypress keyup 순서 input에서 마지막 글자까지 인식해서 e.target.value로 key값을 긁어 올 수 있는 것은 keyup일 때다! 
+
+[출처_키이벤트_차이](http://ghstylus.tistory.com/24)
+
+
+
+ 
 
 
