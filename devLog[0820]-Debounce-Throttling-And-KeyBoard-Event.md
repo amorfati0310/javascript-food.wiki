@@ -82,3 +82,17 @@ export default class SearchFormModel {
   }
 }
 ```
+### Solve 02
+2번째 방식으로 적용함! 
+
+
+### todoMVC 참고 바인딩 하는 부분 
+
+todoMvc참고 관계 맺는 방식 이 방식에 좋은 점 ! 
+view인자는 view메소드에 this를 그대로 가지고 있다. view에 종속되서  호출했으니 this는 view다 
+근데 또 handler에서는 원하는 컨트롤러로 넘겨주었고 이 부분 딱히 view에서 처리하는 로직이 별 거 없이 바로 실행한다면 arrow를 써도 괜찮음 👍 
+```js
+ view.bindSaveKeyWords(this.saveKeyWords.bind(this))
+    view.bindGetRecentKeyWords(this.getRecentKeyWords.bind(this))
+
+```
