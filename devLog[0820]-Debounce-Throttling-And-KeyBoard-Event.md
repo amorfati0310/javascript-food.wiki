@@ -96,3 +96,12 @@ view인자는 view메소드에 this를 그대로 가지고 있다. view에 종�
     view.bindGetRecentKeyWords(this.getRecentKeyWords.bind(this))
 
 ```
+
+
+### 이슈 3 
+
+가로 스크롤이 생기는 부분이 있다 아직 우선순위 하위로 기록만 해놓고 해결 할 것 !!! 
+
+![2018-08-20 10 54 40](https://user-images.githubusercontent.com/25189066/44344639-21abf000-a4cc-11e8-9d55-efc5669e257f.png)
+
+
