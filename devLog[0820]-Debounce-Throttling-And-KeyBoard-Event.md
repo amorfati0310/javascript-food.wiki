@@ -39,3 +39,7 @@ idea
   }
 
 ```
+
+### Solve 01
+ 그 전에 resetKeyword를 받는 input event에서 e.preventDefault()가 걸려 있었기 때문에 form Event를 받지 못했었다. <br>
+그런데 활성화 된 것을 선택했을 때는 e.preventDefault()가 있어야 되기 때문에 !!! keyWord length가 있으면 e.preventDefault()가 실행되도록 수정했다. 
