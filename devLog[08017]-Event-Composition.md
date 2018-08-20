@@ -16,3 +16,22 @@ qs(`li[data-id="${firstIdx}"]`, this.keyWordList))
 qs(`[data-id="${firstIdx}"]`, this.keyWordList)) 
 
 ```
+
+이 부분 해결한 방식 
+조합중이고 그 다음 true-false일 때 2번 실행이 된다. 왜 인지는 잘 모르겠다;;;; 
+그래서 이전 상태값을 가지고 일단 해결하였지만 좋은 방법인지 모르겠다. 다시 공부해보고 적용해야 겠다. 
+```js
+  handleKeyup(e){
+    const {isComposing, keyCode } = e
+    if(this.isUpDownKey(keyCode)){
+      if(!isComposing&&(!this.beforeComposition)) this.handleUpDownKeyPressed(e.keyCode);
+      this.beforeComposition = isComposing;
+    } 
+    else {
+      this.beforeComposition = isComposing;
+      return this.setAjax(e)
+    }
+  }
+
+
+```
