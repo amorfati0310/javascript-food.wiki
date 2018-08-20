@@ -18,7 +18,7 @@ idea
 * SearchForm-> Controller -> LocalStorage
 * SearchForm-> method로 LocalStorage직접 접근 why not?
 
-모델 컨트롤러 따로 뺄 필요성을 못 느껴서 바로 접근해서 저장시키려 하는데 문제는 ? key값을 어떻게 지정해줄까?? <br>
+모델 컨트롤러 따로 뺄 필요성을 못 느껴서 바로 접근해서 저장시키려 하는데 문제는 ?<br> key값을 어떻게 지정해줄까?? <br>
 또 따로 프로퍼티를 빼야 되나 이렇게 생각하면 이 부분을 Model에 위임하는 것도 괜찮을지도 ;;;<br>
 왜냐하면 뭔가 저장되는 속성값을 FormView가 가지고 있는 것은 좀 이상하단 생각이 든다. <br>
 ```js
