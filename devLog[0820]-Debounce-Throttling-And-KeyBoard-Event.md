@@ -43,3 +43,42 @@ idea
 ### Solve 01
  그 전에 resetKeyword를 받는 input event에서 e.preventDefault()가 걸려 있었기 때문에 form Event를 받지 못했었다. <br>
 그런데 활성화 된 것을 선택했을 때는 e.preventDefault()가 있어야 되기 때문에 !!! keyWord length가 있으면 e.preventDefault()가 실행되도록 수정했다. 
+
+
+
+
+### 이슈02 
+
+LocalStorage사용 중에 key/Value쌍으로 저장하고 꺼내올 때도 key값을 통해서 value를 꺼내오는데 <br>
+LocalStorage사용으로 값을 읽어 올 때 어떤 식으로 해야할지 고민 <br>
+1. key값 리스트를 저장하고 나중에 그 key를 통해서 꺼내온다. 
+이렇게 되면 새로고침시에는 ? keyList가 날라가면 꺼내올 방법이 없기 때문에 
+1.1 keyList를 const로 미리 정해놓고 maxKeyWordsLength를 지정한다. 
+
+2번 방법은 preFix만 저장해놓고 
+localStorage 
+preFix-length-1
+preFix-length-2
+이런식으로 꺼내서 쓴다?
+
+```js
+
+export default class SearchFormModel {
+  constructor() {
+    this.id = 0;
+    this.KeyList = []
+  }
+  saveKeyWords(data) {
+    const key = `keyword-${this.id++}`;
+    this.KeyList.push({key: data});
+   // 로컬스토리지 사본을 저장하면 뭐하러 로컬스토리지 씀?
+    localStorage.setItem(key, data)
+  }
+  getKeyWords(){
+    // 문제는 새로고침시 로컬 스토리지에 Key값을 어떻게 아는지 ...
+   
+    const recentKeyWords = []
+    localStorage.getItem()
+  }
+}
+```
