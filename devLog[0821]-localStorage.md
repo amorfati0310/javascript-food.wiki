@@ -91,3 +91,25 @@ export const keyWordListTemplate = (keyword, keywordList) =>{
 일단 keyWordObjList /keyWordTextListTemplate 이정도로 수정할까 ?;;; 
 
 ```
+
+
+### [ChangeEvent](https://stackoverflow.com/questions/1443292/how-do-i-implement-onchange-of-input-type-text-with-jquery)
+<br>
+input Change Event는 React에서 onChange가 계속 받은 걸로 기억해서 왜 event를 계속 못 읽지 했는데 ... focus를 잃었을 때만 한 번 발생한다. 
+지속적인 감지는 `key up 아니면 change를 통해서 `
+
+### issue 
+```js
+  handleKeyup(e){
+     const {isComposing} = e
+    if(isComposing) this.deBounceKeyEvents(e)
+  }
+이렇게 하면 근데 지울때 적용이 안 된다. 
+isComposing은 계속 있어야 되나 ? -> 이 부분이 없애면 debounce로만 ajax통신을 하기 때문에 제대로 값을 읽어 온다 ! 
+근데 문제는 up down할 때 이상현상이 발생한다. 
+왜 그럴까? -> up/ down 키를 받아서 새로 통신했는데 data가 없다. up/down키를 받았을 때는 ajax로 들어가는 부분에서는 바로 return이 일어나도록 수정 하기 
+```
+1. 우선 keyup으로 해결하려면 어떻게 해야 할까?
+
+
+2. change써서 해보기 
