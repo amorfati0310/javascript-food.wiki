@@ -57,4 +57,37 @@ new Set(keywordList.map(({keyword})=>keyword))
 keywordList = [...keywordSet].map((keyword, id)=>({id, keyword}))
 2번이나 더 돈다. 
 굳이 Set으로 만들어 줘야 하나? 생각해보니 그냥 some으로 검출해서 값이 나오면 바로 return 하면 될 것 같다. 
+
+  let keywordList = this.getLocalItem();
+    const keyWordCounts = keywordList.length
+    // 중복 방지
+    const hasSameData = keywordList.some(keywordData=>keywordData.keyword===data)
+    if(hasSameData) return ;
+    // 저장
+    keywordList = [...keywordList, {id: keyWordCounts, keyword: data}]
+    localStorage.setItem(this.key, JSON.stringify(keywordList))
+
+이렇게 수정 
+```
+
+### 네이밍 
+
+```js
+
+export const recentKeyWordTemplate = (keywords)=>{
+  return keywords.reduce((ac, c) =>(ac += `<li data-id=${c.id}><span>${c.keyword}</span></li>`),``);
+}
+
+export const keyWordTemplate = (keywords)=>{
+  return keywords.reduce((ac, c, ci) =>(ac += `<li data-id=${ci}><span>${c}</span></li>`),``);
+}
+
+export const keyWordListTemplate = (keyword, keywordList) =>{
+  const keyWordTempate = keyWordTemplate(keywordList)
+  const keywordRegex = new RegExp(keyword, 'gi');
+  return keyWordTempate.replace(keywordRegex, `<span class="hl">${keyword}</span>`)
+}
+네이밍 이거 어떻게 하지 ;;; 
+일단 keyWordObjList /keyWordTextListTemplate 이정도로 수정할까 ?;;; 
+
 ```
