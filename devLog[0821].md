@@ -40,3 +40,21 @@ export default class SearchFormModel {
 `var a = localStorage.getItem('key')`<br>
 `a "[object Set]"`<br>
 로컬 스토리지는 문자열로 밖에 저장을 못 한다 _= 고로쿠나 <br>
+
+```js
+  saveKeyWords(data) { 
+    let keywordList = this.getLocalItem();
+    const keyWordCounts = keywordList.length
+    // 중복 방지
+    const keywordSet = new Set(keywordList.map(({keyword})=>keyword))
+    if(keywordSet.has(data)) return ;
+    keywordSet.add(data)
+    keywordList = [...keywordSet].map((keyword, id)=>({id, keyword}))
+    localStorage.setItem(key, JSON.stringify(keywordList))
+  }
+//이렇게 수정했는데 가만 생각해보니 중복 체크를 위해서 너무 순회하는 작업이 많은데 
+new Set(keywordList.map(({keyword})=>keyword))
+keywordList = [...keywordSet].map((keyword, id)=>({id, keyword}))
+2번이나 더 돈다. 
+굳이 Set으로 만들어 줘야 하나? 생각해보니 그냥 some으로 검출해서 값이 나오면 바로 return 하면 될 것 같다. 
+```
