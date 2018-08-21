@@ -12,3 +12,25 @@
 만두 
 만두 
 같은 keyWord는 중복된다. 이런 부분 방지하기 위해서 Set을 써야 하나? 
+```js
+
+export default class SearchFormModel {
+  constructor() {
+    this.KeyList = []
+  }
+  saveKeyWords(data) {
+    const Idx = localStorage.length
+    const key = `keyword-${Idx}`;
+    this.KeyList.push({key: data});
+    localStorage.setItem(key, data)
+  }
+  getKeyWords(){
+    const keyPrefix = `keyword-`
+    const lastIdx = localStorage.length-1;
+    const keyWordCounts = 5;
+    
+    return [...new Array(lastIdx).keys()].map(i=>localStorage.getItem(`${keyPrefix}${i}`)).slice(lastIdx-keyWordCounts)   
+  }
+}
+
+```
