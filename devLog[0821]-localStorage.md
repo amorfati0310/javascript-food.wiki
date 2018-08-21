@@ -126,3 +126,23 @@ isComposing은 계속 있어야 되나 ? -> 이 부분이 없애면 debounce로�
 위/아래 키는 모두 적용해야 될 것 같고 글자가 있으면 다시 focusing될 때 글 글자로 통신해야 될 것 같다
 
 ```
+
+
+### 크롱 리뷰 반영 
+
+* Constructor 객체로 인자 받기 
+* 매직넘버 없애기 
+모둘 위에 const 로 선언하고 가져다 쓰고 최대한 defaultParam도 활용해서 전역 property를 없앤다. 
+이런 전략을 세웠는데 다른데는 어떻게 하고 있나? 알아보자 !!! 
+
+* {type: 1}
+```js
+ handleChangeSelected(type){
+    this.clearActiveClass(qs(`[data-id="${this.active_KeyWordIdx}"]`, this.keyWordList))
+    this.handleChoseActiveIdx(type)
+
+this.handleChoseActiveIdx({type:1}) 이 부분 이해 못함 ;ㅁ;
+어떻게 분기 없이 할 수 있는 거지???
+```
+
+
