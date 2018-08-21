@@ -34,3 +34,11 @@ export default class SearchFormModel {
 }
 
 ```
+
+<img width="984" alt="2018-08-21 1 07 43" src="https://user-images.githubusercontent.com/25189066/44379938-560ec300-a543-11e8-9f8c-5c3c5aeab2c1.png">
+
+var a = localStorage.getItem('key')
+undefined
+a
+"[object Set]"
+로컬 스토리지는 문자열로 밖에 저장을 못 한다 _= 고로쿠나 
