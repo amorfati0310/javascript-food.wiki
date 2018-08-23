@@ -3,9 +3,11 @@
 
 고민 사항 
 Key값을 
-Recent 최근 검색한 모음
-CacheKey을 따로 분류해서 ajax로 검색한 모음 2가지로만 분류하고 Cachekey안에는 객체에 key List이런 식이 좋으려나 했으나 그냥 괜히 depth만 깊어지는 것 같아서 이대로 적용했다. 
-Why? 지저분해 보여서 localStorage 자체가? 근데 사용하는데 불편하지 않아서... 쓸데 없는 고민을 한 것 같다 ;;;
+Recent 최근 검색한 모음<br>
+CacheKey을 따로 분류해서 ajax로 검색한 모음 2가지로만 분류하고 Cachekey안에는 객체에 key List이런 식이<br>
+ 좋으려나 했으나 그냥 괜히 depth만 깊어지는 것 같아서 이대로 적용했다. <br>
+Why? 지저분해 보여서 localStorage 자체가? 근데 사용하는데 불편하지 않아서...<br>
+쓸데 없는 고민을 한 것 같다 ;;;
 
 ```js
 Storage 
