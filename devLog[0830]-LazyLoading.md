@@ -28,3 +28,16 @@
 
 ```
 
+왜 안 된다는 이유는 발견 못했다. 추청은 type="module"에서 문자열 기반은 지원 안 하는 걸 수도 ???
+
+1. 우선 type="module" 을 빼고 다른 script를 동적으로 그냥 추가해보자 
+type="module"을 빼도 문자열 기반 insertAdjacentHTML로 추가한 것은 update동적으로 반응을 못한다. 
+
+2. node를 만들어서 
+dom appendChild로 써야 동적인 로딩이 된다. 
+```javascript
+ const searchScript = document.createElement("script");
+ searchScript.setAttribute("src", "./js/lazySearchLoad.js");
+ searchScript.setAttribute("type", "module");
+```
+
