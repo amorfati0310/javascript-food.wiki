@@ -22,7 +22,8 @@
     const searchScript = qs("#lazy-search");
     searchScript.setAttribute("src", searchScript.getAttribute("data-src"));
   });
-이런 식으로 적용하니까 제대로 Load가 되고 잘 적용이 된다 _=''' 아 물론 2번째 것이 html에 붙이는 것 보다 깔끔해서 좋긴 한데 
+이런 식으로 적용하니까 제대로 Load가 되고 잘 적용이 된다 _=
+아 물론 2번째 것이 html에 붙이는 것 보다 깔끔해서 좋긴 한데 
 첫번째 방법이 왜 안되는지 알고 싶다. 왜 안되는 거지 ???
 
 ```
